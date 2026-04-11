@@ -1,16 +1,51 @@
-## Hi there 👋
+# Avishar Sharan
 
-<!--
-**AvisharSharan/AvisharSharan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building efficient, clean, and scalable software - one project at a time.
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/avishars)
+[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/AvisharS)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/_avishar)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:avisharsharan16@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About
+
+I'm someone who builds things - turning theory into production-ready code across full-stack systems, compilers, and machine learning pipelines.
+Fun fact: I genuinely enjoy debugging - yes, really.
+
+- Working on hands-on projects across web dev, ML, and systems programming
+- Open to collaborating on impactful tools, automation ideas, and open-source contributions
+- Always learning how to build things the right way and at scale
+
+---
+
+## Tech Stack
+
+**Languages**
+`C` `C++` `C#` `Python` `JavaScript` `TypeScript` `Java`
+
+**Frontend**
+`React` `Vue.js` `TailwindCSS` `HTML5` `CSS3` `Vite` `Bootstrap` `Framer`
+
+**Backend & APIs**
+`Node.js` `Express.js` `FastAPI` `Flask` `Django` `Socket.io` `JWT` `REST` `Postman`
+
+**Databases**
+`MongoDB` `PostgreSQL` `MySQL` `SQLite`
+
+**ML / Data**
+`PyTorch` `TensorFlow` `Keras` `scikit-learn` `Pandas` `NumPy` `Matplotlib` `Plotly`
+
+**Cloud & DevOps**
+`AWS` `Google Cloud` `Cloudflare` `Vercel` `Git`
+
+**Design & Tools**
+`Adobe Photoshop` `Figma` `Canva`
+
+**Game Development**
+`Unity` `Godot` `Unreal Engine`
+
+---
+
+*Open to interesting problems. Feel free to reach out.*
